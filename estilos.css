@@ -1,0 +1,107 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f5f5f5;
+        }
+
+        h1,
+        h2 {
+            color: #333;
+        }
+
+        .contenedor {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 6px;
+            margin-top: 4px;
+            box-sizing: border-box;
+            border: 1px solid #aaa;
+        }
+
+        textarea {
+            height: 80px;
+            resize: vertical;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 8px 20px;
+            background: #3366cc;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #254d99;
+        }
+
+        #mensaje {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        th {
+            background: #dde;
+        }
+
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        #nombre_usuario {
+            background: #eee;
+        }
+
+        /* Select de estado en la tabla */
+        .select-estado {
+            padding: 4px;
+            border: 1px solid #aaa;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .select-estado.ABIERTO {
+            color: green;
+        }
+
+        .select-estado.EN_CURSO {
+            color: orange;
+        }
+
+        .select-estado.CERRADO {
+            color: gray;
+        }
+
+        .msg-estado {
+            font-size: 12px;
+            margin-left: 5px;
+        }

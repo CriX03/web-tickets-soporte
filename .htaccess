@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# Redirigir /api/tickets o /api/tickets/{id} al archivo PHP de la API
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^api/tickets(/.*)?$ api/tickets.php [L,QSA]
